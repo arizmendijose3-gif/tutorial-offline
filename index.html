@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Desarrollo Móvil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CONTROL DE VERSIONES -->
+<div id="version">Versión 1.0.0</div>
+
+<!-- LOGIN -->
+<div id="loginContainer">
+    <h2>Iniciar Sesión</h2>
+    <input type="text" id="user" placeholder="Usuario">
+    <input type="password" id="pass" placeholder="Contraseña">
+    <button onclick="login()">Entrar</button>
+    <p id="loginMsg"></p>
+</div>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div id="content" style="display:none;">
+    <header>
+        <h1>Temas de Desarrollo Móvil</h1>
+        <button onclick="logout()">Cerrar sesión</button>
+    </header>
+
+    <section>
+        <h2>Gestión de Sensores</h2>
+        <img src="sensores.jpg" alt="Sensores">
+        <p>Los dispositivos móviles incluyen sensores como acelerómetro, giroscopio, proximidad, luz, etc.</p>
+        <ul>
+            <li>Identificación de sensores disponibles.</li>
+            <li>Habilitación y procesamiento de datos.</li>
+        </ul>
+        <a href="https://developer.android.com/guide/topics/sensors">Más información</a>
+    </section>
+
+    <section>
+        <h2>Servicios y Notificaciones</h2>
+        <img src="servicios.jpg" alt="Servicios">
+        <p>Los servicios permiten ejecutar tareas en segundo plano.</p>
+        <p>Las notificaciones informan al usuario sobre eventos importantes.</p>
+        <a href="https://developer.android.com/guide/components/services">Documentación oficial</a>
+    </section>
+
+    <section>
+        <h2>Librerías y Toolkits</h2>
+        <img src="librerias.jpg" alt="Librerías">
+        <p>Incluyen SDKs, frameworks y herramientas para desarrollo móvil.</p>
+        <ul>
+            <li>Retrofit</li>
+            <li>Glide</li>
+            <li>Firebase</li>
+        </ul>
+        <a href="https://firebase.google.com/">Firebase</a>
+    </section>
+
+    <section>
+        <h2>Depuración y Seguridad</h2>
+        <img src="seguridad.jpg" alt="Seguridad">
+        <p>Incluye herramientas para detectar errores, analizar registros y proteger la app.</p>
+        <ul>
+            <li>Permisos</li>
+            <li>Cifrado</li>
+            <li>Configuración segura</li>
+        </ul>
+        <a href="https://owasp.org/www-project-mobile-top-10/">OWASP Mobile</a>
+    </section>
+
+    <section>
+        <h2>Empaquetado y Despliegue</h2>
+        <img src="empaquetado.jpg" alt="Empaquetado">
+        <p>Proceso para convertir tu proyecto en una APK lista para distribución.</p>
+        <ul>
+            <li>Firmado de aplicaciones</li>
+            <li>Compilación</li>
+            <li>Canales de distribución</li>
+        </ul>
+        <a href="https://developer.android.com/studio/publish">Publicación Android</a>
+    </section>
+
+    <section>
+        <h2>Plataformas y Canales de Distribución</h2>
+        <img src="distribucion.jpg" alt="Distribución">
+        <p>Incluye Google Play, App Store y tiendas alternativas.</p>
+        <ul>
+            <li>Requisitos</li>
+            <li>Políticas</li>
+            <li>Pruebas A/B</li>
+        </ul>
+        <a href="https://play.google.com/console/about/">Google Play Console</a>
+    </section>
+
+    <!-- REFERENCIAS -->
+    <footer>
+        <h2>Referencias</h2>
+        <p>- Android Developers</p>
+        <p>- OWASP</p>
+        <p>- Firebase Docs</p>
+        <p>- Google Play Console Docs</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
